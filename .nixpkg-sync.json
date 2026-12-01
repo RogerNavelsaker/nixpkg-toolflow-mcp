@@ -6,6 +6,5 @@
   "version_file": "nix/package-manifest.json",
   "version_jq": ".upstream.version",
   "pinned_paths": ["bun.lock", "bun.nix"],
-  "pinned_flake_regex": "bun2nix",
   "sync_script": "bash scripts/sync-from-upstream.sh"
 }
