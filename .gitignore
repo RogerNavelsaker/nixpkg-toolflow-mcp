@@ -3,3 +3,6 @@ result
 
 .devenv/
 result-*
+
+.den/.cache
+.den/.gc-root
